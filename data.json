@@ -1,0 +1,637 @@
+{
+  "foods": [
+    {
+      "name": "Apple",
+      "calories": 95,
+      "macros": {
+        "protein": 0.5,
+        "carbs": 25,
+        "fat": 0.3
+      },
+      "type": "vegetarian",
+      "health_score": 95,
+      "warnings": [],
+      "alternative": null,
+      "category": "healthy",
+      "mood_tags": [
+        "happy",
+        "tired"
+      ],
+      "goal_tags": [
+        "weight loss",
+        "maintenance"
+      ],
+      "reason": "High in fiber, vitamin C, and antioxidants. A perfect low-calorie snack.",
+      "image": "images/apple.png",
+      "emoji": "🍎"
+    },
+    {
+      "name": "Grilled Chicken Breast",
+      "calories": 165,
+      "macros": {
+        "protein": 31,
+        "carbs": 0,
+        "fat": 3.6
+      },
+      "type": "non-vegetarian",
+      "health_score": 90,
+      "warnings": [],
+      "alternative": "Paneer Tikka or Tofu Steak",
+      "category": "healthy",
+      "mood_tags": [
+        "tired",
+        "happy"
+      ],
+      "goal_tags": [
+        "muscle gain",
+        "weight loss"
+      ],
+      "reason": "Excellent lean protein source, ideal for muscle recovery and growth.",
+      "image": "images/grilled_chicken_breast.png",
+      "emoji": "🍗"
+    },
+    {
+      "name": "Quinoa Salad",
+      "calories": 222,
+      "macros": {
+        "protein": 8,
+        "carbs": 39,
+        "fat": 3.6
+      },
+      "type": "vegetarian",
+      "health_score": 98,
+      "warnings": [],
+      "alternative": null,
+      "category": "healthy",
+      "mood_tags": [
+        "happy",
+        "stressed"
+      ],
+      "goal_tags": [
+        "weight loss",
+        "maintenance"
+      ],
+      "reason": "Complete protein with all 9 essential amino acids. Rich in fiber and iron.",
+      "image": "images/quinoa_salad.png",
+      "emoji": "🥗"
+    },
+    {
+      "name": "Double Cheeseburger",
+      "calories": 500,
+      "macros": {
+        "protein": 27,
+        "carbs": 33,
+        "fat": 28
+      },
+      "type": "non-vegetarian",
+      "health_score": 25,
+      "warnings": [
+        "High saturated fat",
+        "High sodium",
+        "Processed ingredients"
+      ],
+      "alternative": "Grilled chicken burger on whole-wheat bun",
+      "category": "junk",
+      "mood_tags": [
+        "stressed"
+      ],
+      "goal_tags": [],
+      "reason": "Very high in saturated fat and sodium. Occasional treat only.",
+      "image": "images/double_cheeseburger.png",
+      "emoji": "🍔"
+    },
+    {
+      "name": "French Fries",
+      "calories": 311,
+      "macros": {
+        "protein": 3.4,
+        "carbs": 41,
+        "fat": 15
+      },
+      "type": "vegetarian",
+      "health_score": 22,
+      "warnings": [
+        "High salt",
+        "Deep fried",
+        "Trans fats"
+      ],
+      "alternative": "Baked Sweet Potato Wedges",
+      "category": "junk",
+      "mood_tags": [
+        "stressed"
+      ],
+      "goal_tags": [],
+      "reason": "Deep-frying adds unhealthy fats. High caloric density with low nutrients.",
+      "image": "images/french_fries.png",
+      "emoji": "🍟"
+    },
+    {
+      "name": "Oatmeal with Berries",
+      "calories": 250,
+      "macros": {
+        "protein": 7,
+        "carbs": 45,
+        "fat": 4
+      },
+      "type": "vegetarian",
+      "health_score": 94,
+      "warnings": [],
+      "alternative": null,
+      "category": "healthy",
+      "mood_tags": [
+        "tired",
+        "stressed"
+      ],
+      "goal_tags": [
+        "weight loss",
+        "maintenance"
+      ],
+      "reason": "Complex carbs for sustained energy. Beta-glucan fiber lowers cholesterol.",
+      "image": "images/oatmeal_with_berries.png",
+      "emoji": "🥣"
+    },
+    {
+      "name": "Soda",
+      "calories": 140,
+      "macros": {
+        "protein": 0,
+        "carbs": 39,
+        "fat": 0
+      },
+      "type": "vegetarian",
+      "health_score": 8,
+      "warnings": [
+        "High sugar",
+        "Empty calories",
+        "Phosphoric acid"
+      ],
+      "alternative": "Sparkling water with lemon and mint",
+      "category": "junk",
+      "mood_tags": [],
+      "goal_tags": [],
+      "reason": "39g of sugar spikes blood glucose rapidly. Zero nutritional value.",
+      "image": "images/soda.png",
+      "emoji": "🥤"
+    },
+    {
+      "name": "Salmon Fillet",
+      "calories": 280,
+      "macros": {
+        "protein": 30,
+        "carbs": 0,
+        "fat": 15
+      },
+      "type": "non-vegetarian",
+      "health_score": 97,
+      "warnings": [],
+      "alternative": "Chia seed pudding with walnuts (vegetarian omega-3)",
+      "category": "healthy",
+      "mood_tags": [
+        "stressed",
+        "tired"
+      ],
+      "goal_tags": [
+        "muscle gain",
+        "maintenance"
+      ],
+      "reason": "Rich in Omega-3 DHA & EPA, which reduce inflammation and boost brain health.",
+      "image": "images/salmon_fillet.png",
+      "emoji": "🐟"
+    },
+    {
+      "name": "Chocolate Brownie",
+      "calories": 400,
+      "macros": {
+        "protein": 4,
+        "carbs": 55,
+        "fat": 20
+      },
+      "type": "vegetarian",
+      "health_score": 18,
+      "warnings": [
+        "High sugar",
+        "High fat",
+        "Refined flour"
+      ],
+      "alternative": "Dark chocolate (85% cocoa) square",
+      "category": "junk",
+      "mood_tags": [
+        "stressed"
+      ],
+      "goal_tags": [],
+      "reason": "Very high in refined sugar and saturated fat, causes energy crash.",
+      "image": "images/chocolate_brownie.png",
+      "emoji": "🍫"
+    },
+    {
+      "name": "Almonds",
+      "calories": 164,
+      "macros": {
+        "protein": 6,
+        "carbs": 6,
+        "fat": 14
+      },
+      "type": "vegetarian",
+      "health_score": 92,
+      "warnings": [],
+      "alternative": null,
+      "category": "healthy",
+      "mood_tags": [
+        "stressed",
+        "tired"
+      ],
+      "goal_tags": [
+        "maintenance",
+        "muscle gain"
+      ],
+      "reason": "Healthy monounsaturated fats, vitamin E, and magnesium for stress relief.",
+      "image": "images/almonds.png",
+      "emoji": "🥜"
+    },
+    {
+      "name": "Paneer Tikka",
+      "calories": 250,
+      "macros": {
+        "protein": 18,
+        "carbs": 8,
+        "fat": 16
+      },
+      "type": "vegetarian",
+      "health_score": 78,
+      "warnings": [],
+      "alternative": null,
+      "category": "healthy",
+      "mood_tags": [
+        "happy"
+      ],
+      "goal_tags": [
+        "muscle gain",
+        "maintenance"
+      ],
+      "reason": "High-quality vegetarian protein. Calcium-rich for bone health.",
+      "image": "images/paneer_tikka.png",
+      "emoji": "🧀"
+    },
+    {
+      "name": "Greek Yogurt with Honey",
+      "calories": 180,
+      "macros": {
+        "protein": 15,
+        "carbs": 20,
+        "fat": 5
+      },
+      "type": "vegetarian",
+      "health_score": 88,
+      "warnings": [],
+      "alternative": null,
+      "category": "healthy",
+      "mood_tags": [
+        "happy",
+        "tired"
+      ],
+      "goal_tags": [
+        "weight loss",
+        "muscle gain"
+      ],
+      "reason": "Probiotics for gut health, high protein keeps you full longer.",
+      "image": "images/greek_yogurt_with_honey.png",
+      "emoji": "🍯"
+    },
+    {
+      "name": "Instant Noodles",
+      "calories": 380,
+      "macros": {
+        "protein": 8,
+        "carbs": 52,
+        "fat": 14
+      },
+      "type": "vegetarian",
+      "health_score": 15,
+      "warnings": [
+        "High sodium",
+        "Preservatives (TBHQ)",
+        "MSG",
+        "Refined carbs"
+      ],
+      "alternative": "Whole-wheat pasta with vegetables",
+      "category": "junk",
+      "mood_tags": [
+        "stressed",
+        "tired"
+      ],
+      "goal_tags": [],
+      "reason": "Extremely high in sodium and preservatives. Linked to metabolic issues.",
+      "image": "images/instant_noodles.png",
+      "emoji": "🍜"
+    },
+    {
+      "name": "Banana Smoothie",
+      "calories": 200,
+      "macros": {
+        "protein": 5,
+        "carbs": 40,
+        "fat": 2
+      },
+      "type": "vegetarian",
+      "health_score": 85,
+      "warnings": [],
+      "alternative": null,
+      "category": "healthy",
+      "mood_tags": [
+        "tired",
+        "happy"
+      ],
+      "goal_tags": [
+        "weight loss",
+        "maintenance"
+      ],
+      "reason": "Natural sugars and potassium give an instant energy boost.",
+      "image": "images/banana_smoothie.png",
+      "emoji": "🍌"
+    },
+    {
+      "name": "Egg White Omelette",
+      "calories": 120,
+      "macros": {
+        "protein": 20,
+        "carbs": 2,
+        "fat": 3
+      },
+      "type": "non-vegetarian",
+      "health_score": 91,
+      "warnings": [],
+      "alternative": "Moong Dal Chilla (vegetarian)",
+      "category": "healthy",
+      "mood_tags": [
+        "tired",
+        "happy"
+      ],
+      "goal_tags": [
+        "weight loss",
+        "muscle gain"
+      ],
+      "reason": "Pure protein with almost zero fat. Perfect post-workout meal.",
+      "image": "images/egg_white_omelette.png",
+      "emoji": "🍳"
+    },
+    {
+      "name": "Pizza Slice",
+      "calories": 285,
+      "macros": {
+        "protein": 12,
+        "carbs": 36,
+        "fat": 10
+      },
+      "type": "vegetarian",
+      "health_score": 30,
+      "warnings": [
+        "High sodium",
+        "Refined flour",
+        "Processed cheese"
+      ],
+      "alternative": "Homemade whole-wheat flatbread with veggies",
+      "category": "junk",
+      "mood_tags": [
+        "happy",
+        "stressed"
+      ],
+      "goal_tags": [],
+      "reason": "Refined dough and processed cheese are high in sodium and empty calories.",
+      "image": "images/pizza_slice.png",
+      "emoji": "🍕"
+    },
+    {
+      "name": "Avocado Toast",
+      "calories": 220,
+      "macros": {
+        "protein": 5,
+        "carbs": 24,
+        "fat": 12
+      },
+      "type": "vegetarian",
+      "health_score": 88,
+      "warnings": [],
+      "alternative": null,
+      "category": "healthy",
+      "mood_tags": [
+        "happy",
+        "stressed"
+      ],
+      "goal_tags": [
+        "maintenance"
+      ],
+      "reason": "Healthy monounsaturated fats support heart health and keep you satisfied.",
+      "image": null,
+      "emoji": "🥑"
+    },
+    {
+      "name": "Fried Chicken Wings",
+      "calories": 430,
+      "macros": {
+        "protein": 24,
+        "carbs": 15,
+        "fat": 30
+      },
+      "type": "non-vegetarian",
+      "health_score": 28,
+      "warnings": [
+        "Deep fried",
+        "High sodium",
+        "Trans fats"
+      ],
+      "alternative": "Grilled chicken skewers with herbs",
+      "category": "junk",
+      "mood_tags": [
+        "stressed"
+      ],
+      "goal_tags": [],
+      "reason": "Deep frying creates trans fats. Very high calorie density per serving.",
+      "image": null,
+      "emoji": "🍗"
+    },
+    {
+      "name": "Lentil Soup (Dal)",
+      "calories": 180,
+      "macros": {
+        "protein": 12,
+        "carbs": 28,
+        "fat": 2
+      },
+      "type": "vegetarian",
+      "health_score": 93,
+      "warnings": [],
+      "alternative": null,
+      "category": "healthy",
+      "mood_tags": [
+        "stressed",
+        "tired"
+      ],
+      "goal_tags": [
+        "weight loss",
+        "maintenance"
+      ],
+      "reason": "Excellent plant protein and fiber. Iron and folate support energy levels.",
+      "image": null,
+      "emoji": "🍲"
+    },
+    {
+      "name": "Dark Chocolate (85%)",
+      "calories": 170,
+      "macros": {
+        "protein": 3,
+        "carbs": 13,
+        "fat": 12
+      },
+      "type": "vegetarian",
+      "health_score": 75,
+      "warnings": [],
+      "alternative": null,
+      "category": "healthy",
+      "mood_tags": [
+        "stressed",
+        "happy"
+      ],
+      "goal_tags": [
+        "maintenance"
+      ],
+      "reason": "Flavonoids lower blood pressure. Triggers serotonin, a natural mood booster.",
+      "image": null,
+      "emoji": "🍫"
+    },
+    {
+      "name": "Brown Rice Bowl",
+      "calories": 215,
+      "macros": {
+        "protein": 5,
+        "carbs": 45,
+        "fat": 2
+      },
+      "type": "vegetarian",
+      "health_score": 82,
+      "warnings": [],
+      "alternative": null,
+      "category": "healthy",
+      "mood_tags": [
+        "tired"
+      ],
+      "goal_tags": [
+        "maintenance",
+        "muscle gain"
+      ],
+      "reason": "Slow-digesting complex carbs provide steady, long-lasting energy.",
+      "image": null,
+      "emoji": "🍚"
+    },
+    {
+      "name": "Ice Cream Sundae",
+      "calories": 350,
+      "macros": {
+        "protein": 5,
+        "carbs": 50,
+        "fat": 15
+      },
+      "type": "vegetarian",
+      "health_score": 20,
+      "warnings": [
+        "High sugar",
+        "High fat",
+        "Artificial flavors"
+      ],
+      "alternative": "Frozen banana ice cream with cocoa",
+      "category": "junk",
+      "mood_tags": [
+        "happy",
+        "stressed"
+      ],
+      "goal_tags": [],
+      "reason": "Loaded with added sugars and artificial ingredients. Very calorie-dense.",
+      "image": null,
+      "emoji": "🍨"
+    },
+    {
+      "name": "Chicken Tikka",
+      "calories": 200,
+      "macros": {
+        "protein": 28,
+        "carbs": 5,
+        "fat": 8
+      },
+      "type": "non-vegetarian",
+      "health_score": 82,
+      "warnings": [],
+      "alternative": "Soya Tikka (vegetarian)",
+      "category": "healthy",
+      "mood_tags": [
+        "happy",
+        "tired"
+      ],
+      "goal_tags": [
+        "muscle gain",
+        "weight loss"
+      ],
+      "reason": "Grilled preparation retains protein. Spices like turmeric are anti-inflammatory.",
+      "image": null,
+      "emoji": "🍢"
+    },
+    {
+      "name": "Green Tea",
+      "calories": 2,
+      "macros": {
+        "protein": 0,
+        "carbs": 0,
+        "fat": 0
+      },
+      "type": "vegetarian",
+      "health_score": 96,
+      "warnings": [],
+      "alternative": null,
+      "category": "healthy",
+      "mood_tags": [
+        "stressed",
+        "tired"
+      ],
+      "goal_tags": [
+        "weight loss",
+        "maintenance"
+      ],
+      "reason": "L-theanine promotes calm focus. Catechins boost metabolism naturally.",
+      "image": null,
+      "emoji": "🍵"
+    },
+    {
+      "name": "Energy Drink",
+      "calories": 210,
+      "macros": {
+        "protein": 0,
+        "carbs": 54,
+        "fat": 0
+      },
+      "type": "vegetarian",
+      "health_score": 12,
+      "warnings": [
+        "High sugar",
+        "High caffeine",
+        "Artificial sweeteners",
+        "Taurine"
+      ],
+      "alternative": "Black coffee or green tea",
+      "category": "junk",
+      "mood_tags": [
+        "tired"
+      ],
+      "goal_tags": [],
+      "reason": "Excessive caffeine and sugar cause crashes. Harmful to heart over time.",
+      "image": null,
+      "emoji": "⚡"
+    }
+  ],
+  "history": [
+    {
+      "name": "Lentil Soup (Dal)",
+      "calories": 180,
+      "health_score": 93,
+      "category": "healthy",
+      "timestamp": "2026-03-31 15:32"
+    }
+  ]
+}

@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="NutriMind AI v2.0 -- AI-powered food & health assistant with camera scanning, chatbot, and hospital finder.">
+  <title>NutriMind AI -- Smart Food & Health Assistant</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- ═══ Profile Onboarding Modal ═══ -->
+  <div id="profile-modal" class="modal-overlay hidden">
+    <div class="modal-card">
+      <div class="modal-header">
+        <span class="modal-emoji">🧬</span>
+        <h2 class="headline-md">Create Your Profile</h2>
+        <p class="body-sm" style="margin-top:4px">Personalize your NutriMind experience</p>
+      </div>
+      <form id="profile-form">
+        <div class="form-group">
+          <label class="form-label" for="p-name">Your Name</label>
+          <input class="form-input" id="p-name" type="text" placeholder="e.g., Priya" required>
+        </div>
+        <div class="bento-grid bento-2">
+          <div class="form-group">
+            <label class="form-label" for="p-age">Age</label>
+            <input class="form-input" id="p-age" type="number" min="10" max="100" placeholder="25" required>
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="p-gender">Gender</label>
+            <select class="form-select" id="p-gender">
+              <option value="female">Female</option>
+              <option value="male">Male</option>
+              <option value="other">Other</option>
+            </select>
+          </div>
+        </div>
+        <div class="bento-grid bento-2">
+          <div class="form-group">
+            <label class="form-label" for="p-height">Height (cm)</label>
+            <input class="form-input" id="p-height" type="number" min="80" max="250" placeholder="165" required>
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="p-weight">Weight (kg)</label>
+            <input class="form-input" id="p-weight" type="number" min="20" max="300" placeholder="60" required>
+          </div>
+        </div>
+        <div class="bento-grid bento-2">
+          <div class="form-group">
+            <label class="form-label" for="p-diet">Diet</label>
+            <select class="form-select" id="p-diet">
+              <option value="vegetarian">Vegetarian</option>
+              <option value="non-vegetarian">Non-Veg</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="p-goal">Goal</label>
+            <select class="form-select" id="p-goal">
+              <option value="weight loss">Lose Weight</option>
+              <option value="muscle gain">Build Muscle</option>
+              <option value="maintenance">Maintain</option>
+            </select>
+          </div>
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="p-allergies">Allergies (optional)</label>
+          <input class="form-input" id="p-allergies" type="text" placeholder="e.g., peanuts, dairy">
+        </div>
+        <button type="submit" class="btn-neon" style="width:100%;justify-content:center;margin-top:8px">Save Profile</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- ═══ Top Bar ═══ -->
+  <header class="topbar">
+    <span class="topbar-brand">NutriMind AI</span>
+    <div style="display:flex;gap:8px;align-items:center">
+      <div class="topbar-icon" id="chat-toggle" title="AI Chat">💬</div>
+      <div class="topbar-icon" id="profile-edit-btn" title="Profile">👤</div>
+    </div>
+  </header>
+
+  <div class="app-container">
+
+    <!-- ══════════ PAGE: HOME ══════════ -->
+    <section id="page-home" class="page active">
+      <div class="hero-section">
+        <div class="hero-tagline">Eat Smart.<br><span>Live Better.</span></div>
+        <p class="hero-sub">AI-powered nutrition assistant with camera scanning, smart chatbot, and health insights.</p>
+      </div>
+
+      <div class="hero-food-card" id="hero-food-card">
+        <img src="" alt="Featured food" id="hero-food-img">
+        <div class="ai-overlay">
+          <span class="ai-tag">AI ANALYSIS</span>
+          <span class="ai-match" id="hero-food-match">98% Match</span>
+        </div>
+        <div class="ai-progress"></div>
+      </div>
+
+      <div class="text-center">
+        <button class="btn-neon" id="thirty-sec-btn">Get Started</button>
+      </div>
+      <div id="thirty-sec-result" class="result-area hidden"></div>
+
+      <!-- Profile card (shown after profile setup) -->
+      <div id="home-profile-card" class="card mt-6 hidden">
+        <div class="flex-between">
+          <div>
+            <div class="label-sm">Welcome back</div>
+            <div class="headline-sm" id="home-user-name">User</div>
+          </div>
+          <div class="bmi-badge" id="home-bmi">--</div>
+        </div>
+      </div>
+
+      <div class="section-title" style="margin-top:2rem">Daily Insight</div>
+      <div class="card card-highlight">
+        <div class="card-icon teal">⚡</div>
+        <div class="headline-sm">Energy Levels</div>
+        <div class="body-md" style="margin-top:4px">Predicted peak: 2:00 PM</div>
+        <div class="energy-bars">
+          <div class="energy-bar low"  style="height:30%"></div>
+          <div class="energy-bar mid"  style="height:50%"></div>
+          <div class="energy-bar mid"  style="height:65%"></div>
+          <div class="energy-bar high" style="height:85%"></div>
+          <div class="energy-bar high" style="height:100%"></div>
+          <div class="energy-bar mid"  style="height:70%"></div>
+        </div>
+      </div>
+      <div class="bento-grid bento-2">
+        <div class="card"><div class="card-icon purple">💧</div><div class="stat-value">1.8L</div><div class="stat-label">Hydration</div></div>
+        <div class="card"><div class="card-icon teal">🔥</div><div class="stat-value" id="home-cal-stat">1,420</div><div class="stat-label">Calories</div></div>
+      </div>
+      <div class="card scan-prompt-card mt-4" onclick="switchTab('scanner')">
+        <div><div class="headline-sm" style="margin-bottom:4px">New Meal?</div><div class="body-md">Scan now for instant stats</div><span class="arrow-link">&#8594;</span></div>
+        <span class="scan-icon-float">📷</span>
+      </div>
+      <div class="mindbody-card">
+        <div class="mindbody-header">
+          <div class="mindbody-dot">🧠</div>
+          <div><div class="headline-sm">Mind-Body Sync</div><div class="body-sm">Personalized by NutriMind AI</div></div>
+        </div>
+        <p class="body-md">Our AI monitors your micronutrient intake to optimize cognitive performance and metabolic health.</p>
+      </div>
+    </section>
+
+    <!-- ══════════ PAGE: SCANNER (Camera + Text) ══════════ -->
+    <section id="page-scanner" class="page">
+      <div class="section-title">AI Food Scanner</div>
+
+      <!-- Camera Section -->
+      <div class="card camera-card">
+        <div class="camera-viewport" id="camera-viewport">
+          <video id="camera-video" autoplay playsinline></video>
+          <canvas id="camera-canvas" class="hidden"></canvas>
+          <img id="camera-snapshot" class="hidden" alt="Captured">
+          <div id="camera-placeholder" class="camera-placeholder">
+            <span style="font-size:2.5rem">📷</span>
+            <p class="body-md">Tap to start camera</p>
+          </div>
+        </div>
+        <div class="camera-controls">
+          <button class="btn-ghost" id="camera-start-btn">Start Camera</button>
+          <button class="btn-neon" id="camera-capture-btn" style="display:none">Capture</button>
+          <button class="btn-ghost" id="camera-scan-btn" style="display:none">Scan Food</button>
+        </div>
+      </div>
+
+      <div class="or-divider">OR ENTER MANUALLY</div>
+
+      <form id="scan-form">
+        <div class="form-group">
+          <label class="form-label" for="scan-food-name">Food Name</label>
+          <input class="form-input" type="text" id="scan-food-name" placeholder="e.g., French Fries, Salmon, Soda...">
+        </div>
+        <button type="submit" class="btn-neon" style="width:100%;justify-content:center">Scan Food</button>
+      </form>
+      <div id="scan-result" class="result-area hidden"></div>
+
+      <div class="section-title">"Is This Healthy?" Quick Check</div>
+      <form id="check-form">
+        <div class="form-row">
+          <div class="form-group"><input class="form-input" type="text" id="check-food-name" placeholder="Type a food name..." required></div>
+          <button type="submit" class="btn-ghost">Check</button>
+        </div>
+      </form>
+      <div id="check-result" class="result-area hidden"></div>
+    </section>
+
+    <!-- ══════════ PAGE: INSIGHTS ══════════ -->
+    <section id="page-insights" class="page">
+      <div class="section-title">Smart Recommendations</div>
+      <form id="recommend-form">
+        <div class="form-group">
+          <label class="form-label" for="diet-type">Diet Type</label>
+          <select class="form-select" id="diet-type">
+            <option value="vegetarian">🥦 Vegetarian</option>
+            <option value="non-vegetarian">🍗 Non-Vegetarian</option>
+          </select>
+        </div>
+        <div class="bento-grid bento-2">
+          <div class="form-group">
+            <label class="form-label" for="mood-type">Mood</label>
+            <select class="form-select" id="mood-type">
+              <option value="happy">😊 Happy</option>
+              <option value="stressed">😫 Stressed</option>
+              <option value="tired">😴 Tired</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="health-goal">Goal</label>
+            <select class="form-select" id="health-goal">
+              <option value="weight loss">📉 Lose</option>
+              <option value="muscle gain">💪 Gain</option>
+              <option value="maintenance">⚖️ Maintain</option>
+            </select>
+          </div>
+        </div>
+        <button type="submit" class="btn-neon" style="width:100%;justify-content:center">Get Recommendations</button>
+      </form>
+      <div id="recommend-results" class="result-area hidden"></div>
+    </section>
+
+    <!-- ══════════ PAGE: HOSPITALS ══════════ -->
+    <section id="page-hospitals" class="page">
+      <div class="section-title">Nearby Hospitals & Clinics</div>
+      <p class="body-md mb-4">Find healthcare facilities near you using your device location.</p>
+      <button class="btn-neon" id="find-hospitals-btn" style="width:100%;justify-content:center">
+        📍 Find Nearby Hospitals
+      </button>
+      <div id="hospital-results" class="result-area hidden"></div>
+    </section>
+
+    <!-- ══════════ PAGE: PROFILE ══════════ -->
+    <section id="page-profile" class="page">
+      <div class="profile-header">
+        <div class="label-sm">Your Diet DNA</div>
+        <div class="profile-dna" id="profile-dna-label">Analyzing...</div>
+      </div>
+      <button class="btn-neon" id="analyze-btn" style="width:100%;justify-content:center">Analyze My Habits</button>
+      <div id="analyze-result" class="result-area hidden"></div>
+
+      <!-- Profile display -->
+      <div id="profile-display" class="card mt-6 hidden">
+        <div class="flex-between mb-4">
+          <div class="headline-sm">My Profile</div>
+          <button class="btn-ghost" id="edit-profile-btn" style="padding:4px 12px;font-size:0.75rem">Edit</button>
+        </div>
+        <div id="profile-details"></div>
+      </div>
+    </section>
+
+  </div><!-- /app-container -->
+
+  <!-- ═══ AI Chatbot Panel ═══ -->
+  <div id="chatbot-panel" class="chatbot-panel hidden">
+    <div class="chatbot-header">
+      <div style="display:flex;align-items:center;gap:8px">
+        <span class="chatbot-avatar">🤖</span>
+        <div>
+          <div class="headline-sm" style="font-size:0.95rem">NutriMind AI</div>
+          <div class="body-sm" style="color:var(--primary)">Online</div>
+        </div>
+      </div>
+      <button class="chatbot-close" id="chat-close">✕</button>
+    </div>
+    <div class="chatbot-messages" id="chat-messages">
+      <div class="chat-msg bot">
+        <div class="chat-bubble bot">Hey! I'm your NutriMind AI assistant. Ask me about food, nutrition, or health tips! 🥗</div>
+      </div>
+    </div>
+    <form class="chatbot-input-area" id="chat-form">
+      <input class="chat-input" id="chat-input" type="text" placeholder="Ask me anything..." autocomplete="off">
+      <button type="submit" class="chat-send">➤</button>
+    </form>
+  </div>
+
+  <!-- FAB -->
+  <button class="fab" id="fab-btn" title="Quick AI Pick">+</button>
+
+  <!-- ═══ Bottom Navigation ═══ -->
+  <nav class="bottom-nav">
+    <div class="bottom-nav-inner">
+      <button class="nav-item active" data-page="home"><span class="nav-icon">🏠</span><span>Home</span></button>
+      <button class="nav-item" data-page="scanner"><span class="nav-icon">📷</span><span>Scanner</span></button>
+      <button class="nav-item" data-page="insights"><span class="nav-icon">📊</span><span>Insights</span></button>
+      <button class="nav-item" data-page="hospitals"><span class="nav-icon">🏥</span><span>Hospitals</span></button>
+      <button class="nav-item" data-page="profile"><span class="nav-icon">👤</span><span>Profile</span></button>
+    </div>
+  </nav>
+
+  <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>

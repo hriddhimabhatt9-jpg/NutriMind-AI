@@ -1,0 +1,17 @@
+[
+  {"name": "Apollo Hospital", "type": "Hospital", "lat": 28.5672, "lng": 77.2100, "phone": "+91-11-26925858", "speciality": "Multi-Specialty"},
+  {"name": "AIIMS Delhi", "type": "Hospital", "lat": 28.5665, "lng": 77.2100, "phone": "+91-11-26588500", "speciality": "Government Super-Specialty"},
+  {"name": "Max Super Speciality Hospital", "type": "Hospital", "lat": 28.5700, "lng": 77.2060, "phone": "+91-11-26515050", "speciality": "Multi-Specialty"},
+  {"name": "Fortis Hospital", "type": "Hospital", "lat": 28.5530, "lng": 77.2580, "phone": "+91-11-42776222", "speciality": "Multi-Specialty"},
+  {"name": "Medanta The Medicity", "type": "Hospital", "lat": 28.4120, "lng": 77.0420, "phone": "+91-124-4141414", "speciality": "Super-Specialty"},
+  {"name": "Sir Ganga Ram Hospital", "type": "Hospital", "lat": 28.6390, "lng": 77.1860, "phone": "+91-11-25861653", "speciality": "Multi-Specialty"},
+  {"name": "BLK Super Speciality Hospital", "type": "Hospital", "lat": 28.6470, "lng": 77.1860, "phone": "+91-11-30403040", "speciality": "Super-Specialty"},
+  {"name": "HealthFirst Clinic", "type": "Clinic", "lat": 28.6290, "lng": 77.2190, "phone": "+91-11-41234567", "speciality": "General Medicine"},
+  {"name": "NutriCare Wellness Center", "type": "Clinic", "lat": 28.6350, "lng": 77.2250, "phone": "+91-11-41567890", "speciality": "Nutrition & Dietetics"},
+  {"name": "CityMed Polyclinic", "type": "Clinic", "lat": 28.6100, "lng": 77.2300, "phone": "+91-11-41891234", "speciality": "General Practice"},
+  {"name": "Safdarjung Hospital", "type": "Hospital", "lat": 28.5680, "lng": 77.2070, "phone": "+91-11-26707437", "speciality": "Government Hospital"},
+  {"name": "Primus Super Speciality Hospital", "type": "Hospital", "lat": 28.5820, "lng": 77.1810, "phone": "+91-11-66206620", "speciality": "Multi-Specialty"},
+  {"name": "Holy Family Hospital", "type": "Hospital", "lat": 28.5620, "lng": 77.2750, "phone": "+91-11-26845600", "speciality": "Multi-Specialty"},
+  {"name": "Manipal Hospital", "type": "Hospital", "lat": 28.5500, "lng": 77.2510, "phone": "+91-11-42444444", "speciality": "Multi-Specialty"},
+  {"name": "DietRight Nutrition Clinic", "type": "Clinic", "lat": 28.5900, "lng": 77.2400, "phone": "+91-11-41234890", "speciality": "Nutrition & Dietetics"}
+]

@@ -1,0 +1,13 @@
+{
+  "name": "hriddhima",
+  "age": 26,
+  "gender": "female",
+  "height": 168,
+  "weight": 64,
+  "diet": "vegetarian",
+  "goal": "weight loss",
+  "allergies": "dairy",
+  "created_at": "2026-03-31 15:32",
+  "bmi": 22.7,
+  "bmi_category": "Normal"
+}

@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>NutriMind AI - Eat Smart. Live Better.</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&amp;family=Inter:wght@300;400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "secondary": "#c9bfff",
+            "primary-fixed-dim": "#00e29d",
+            "on-secondary-fixed": "#1a0063",
+            "on-tertiary-fixed-variant": "#763300",
+            "error": "#ffb4ab",
+            "surface-container-low": "#131b2e",
+            "on-error-container": "#ffdad6",
+            "on-primary-fixed-variant": "#005236",
+            "on-primary-container": "#00724d",
+            "on-background": "#dae2fd",
+            "error-container": "#93000a",
+            "surface-variant": "#2d3449",
+            "surface-tint": "#00e29d",
+            "on-primary-fixed": "#002113",
+            "outline": "#83958a",
+            "surface-dim": "#0b1326",
+            "on-surface": "#dae2fd",
+            "tertiary-fixed-dim": "#ffb68d",
+            "background": "#0b1326",
+            "surface-bright": "#31394d",
+            "on-secondary": "#2e009c",
+            "on-error": "#690005",
+            "surface-container-highest": "#2d3449",
+            "primary": "#f7fff8",
+            "on-secondary-container": "#baaeff",
+            "tertiary-fixed": "#ffdbc9",
+            "tertiary-container": "#ffd9c5",
+            "secondary-container": "#4720ca",
+            "on-surface-variant": "#b9cbbe",
+            "primary-container": "#00ffb2",
+            "inverse-on-surface": "#283044",
+            "inverse-primary": "#006c49",
+            "surface": "#0b1326",
+            "surface-container-high": "#222a3d",
+            "outline-variant": "#3a4a41",
+            "primary-fixed": "#47ffb8",
+            "inverse-surface": "#dae2fd",
+            "on-primary": "#003824",
+            "surface-container-lowest": "#060e20",
+            "secondary-fixed": "#e5deff",
+            "secondary-fixed-dim": "#c9bfff",
+            "on-tertiary": "#532200",
+            "surface-container": "#171f33",
+            "on-secondary-fixed-variant": "#441cc8",
+            "on-tertiary-fixed": "#331200",
+            "tertiary": "#fffcff",
+            "on-tertiary-container": "#a24900"
+          },
+          fontFamily: {
+            "headline": ["Space Grotesk"],
+            "body": ["Inter"],
+            "label": ["Inter"]
+          },
+          borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+        },
+      },
+    }
+  </script>
+<style>
+    body {
+      background-color: #0b1326;
+      color: #dae2fd;
+      font-family: 'Inter', sans-serif;
+      overflow-x: hidden;
+    }
+    .headline-font { font-family: 'Space Grotesk', sans-serif; }
+    .glass-card {
+      background: rgba(255, 255, 255, 0.03);
+      backdrop-filter: blur(20px);
+      -webkit-backdrop-filter: blur(20px);
+    }
+    .neon-glow-primary {
+      box-shadow: 0 0 20px rgba(0, 255, 178, 0.2);
+    }
+    .shimmer-bg {
+      background: linear-gradient(90deg, transparent, rgba(255,255,255,0.05), transparent);
+      background-size: 200% 100%;
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface font-body selection:bg-primary-container selection:text-on-primary-container">
+<!-- Shared Component: TopAppBar -->
+<header class="fixed top-0 w-full z-50 bg-[#0b1326]/40 backdrop-blur-xl">
+<div class="flex justify-between items-center px-6 h-16 w-full shadow-[0_0_20px_rgba(0,226,157,0.06)]">
+<div class="flex items-center gap-3">
+<div class="w-8 h-8 rounded-full overflow-hidden border border-primary-container/30">
+<img alt="User Profile" class="w-full h-full object-cover" data-alt="Stylized modern avatar of a person with high contrast lighting and cybernetic aesthetic details" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA-DWiG3RyitusQi5Vb9DQWQ5otU0G_wrxO8M8dJ-CVqYtTe5dWyG4mnLw7EqhxB5dEkjy0D8mCxHQHKCuIVSNEySamcKhfw9MIhapJ0a5Qm4ehIIYyV7Tuz4IXckeu-xILuUVQ1SPV4fxlBG7CCf7e0ye83wSk6an0BNLo_dvly_wwPPNCMdk7j791C5fTKvXRpMRfeIcNFptNZoyIRSI8tTzOjGwEowggH_tXD28OT3Uf1cpVzd57Bf36GIRiVDEO8fU2T6unA3E"/>
+</div>
+<span class="text-xl font-bold tracking-tighter text-[#00FFB2] font-headline">NutriMind AI</span>
+</div>
+<div class="flex items-center gap-4">
+<button class="p-2 rounded-full hover:bg-white/5 transition-colors active:scale-95 duration-200">
+<span class="material-symbols-outlined text-slate-400">notifications</span>
+</button>
+</div>
+</div>
+<div class="bg-gradient-to-b from-[#131b2e] to-transparent h-px w-full"></div>
+</header>
+<main class="pt-16 pb-32">
+<!-- Hero Section -->
+<section class="relative px-6 pt-12 pb-20 overflow-hidden">
+<!-- Background Ambient Glows -->
+<div class="absolute -top-24 -left-24 w-64 h-64 bg-primary-container/10 blur-[100px] rounded-full"></div>
+<div class="absolute top-1/2 -right-24 w-80 h-80 bg-secondary/10 blur-[120px] rounded-full"></div>
+<div class="relative z-10 flex flex-col items-center text-center">
+<h2 class="font-headline text-display-sm md:text-display-lg text-primary tracking-tighter leading-tight mb-4">
+          Eat Smart.<br/><span class="text-primary-container">Live Better.</span>
+</h2>
+<p class="body-md text-on-surface-variant max-w-xs mx-auto mb-10 tracking-wide">
+          Unlocking the biological potential of your nutrition through futuristic AI analysis.
+        </p>
+<!-- Animated Hero Visual (Glass Container) -->
+<div class="relative w-full max-w-sm aspect-square mb-12 group">
+<div class="absolute inset-0 bg-gradient-to-br from-primary-container/20 to-secondary/20 rounded-[2.5rem] blur-2xl opacity-50 group-hover:opacity-80 transition-opacity"></div>
+<div class="relative h-full w-full glass-card rounded-[2.5rem] p-6 border border-white/5 overflow-hidden flex items-center justify-center">
+<img class="w-full h-full object-cover rounded-[1.5rem] opacity-90 mix-blend-lighten" data-alt="Ultra high-definition close-up of a vibrant healthy bowl with microgreens, glowing edible flowers, and cinematic neon studio lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCwPd3WSJNZI_FoGIokZdngQxasySSf8orwBGKDPFj8mVJ9ulngoCjRyWlmbuwDKXuSG_l87-m34we0dc3ISo6zVG1HylhBp3R4NPlsLIvGPRkTxp0ahy5xnkJqI7N34WGK7HgD7Ohw7JpmE9zYE71P9IUDfKZ1vk6HkulDZIyHw4E_-Aog4pN2WYG8xDrE8f2bwB9VHs1jh6Xw_NAAfPZpq0YdQPeHGtvtpvN3iH9S5Y4TRyj1Yrpy8Gzv3CFWa6EiMBzfyCk-SvQ"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface-dim to-transparent opacity-40"></div>
+<!-- Shimmering Data Overlay -->
+<div class="absolute bottom-6 left-6 right-6 p-4 glass-card rounded-xl border border-white/10">
+<div class="flex justify-between items-center mb-2">
+<span class="label-sm text-primary-container">AI ANALYSIS</span>
+<span class="label-sm text-on-surface-variant">98% Match</span>
+</div>
+<div class="h-1.5 w-full bg-surface-container-highest rounded-full overflow-hidden">
+<div class="h-full bg-gradient-to-r from-primary-container to-primary-fixed w-[85%]"></div>
+</div>
+</div>
+</div>
+</div>
+<button class="px-10 py-5 bg-gradient-to-r from-primary-container to-primary-fixed text-on-primary font-headline font-bold text-lg rounded-xl neon-glow-primary active:scale-95 transition-all duration-300">
+          Get Started
+        </button>
+</div>
+</section>
+<!-- Bento Grid Dashboard Preview -->
+<section class="px-6 mb-12">
+<h3 class="font-headline text-headline-md text-on-surface mb-8">Daily Insight</h3>
+<div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+<!-- Main Large Card -->
+<div class="col-span-2 row-span-2 glass-card rounded-[2rem] p-6 border border-white/5 flex flex-col justify-between min-h-[300px]">
+<div>
+<span class="material-symbols-outlined text-primary-container text-4xl mb-4">bolt</span>
+<h4 class="font-headline text-xl text-primary">Energy Levels</h4>
+<p class="body-md text-on-surface-variant mt-2">Predicted peak: 2:00 PM</p>
+</div>
+<div class="flex items-end gap-2 h-24">
+<div class="flex-1 bg-primary-container/20 h-[40%] rounded-t-lg"></div>
+<div class="flex-1 bg-primary-container/20 h-[60%] rounded-t-lg"></div>
+<div class="flex-1 bg-primary-container/40 h-[80%] rounded-t-lg"></div>
+<div class="flex-1 bg-primary-container h-full rounded-t-lg"></div>
+<div class="flex-1 bg-primary-container/60 h-[70%] rounded-t-lg"></div>
+</div>
+</div>
+<!-- Metric Card 1 -->
+<div class="col-span-1 bg-surface-container-low rounded-[2rem] p-5 flex flex-col items-center justify-center text-center border border-white/5">
+<span class="material-symbols-outlined text-secondary text-2xl mb-2">water_drop</span>
+<span class="text-2xl font-headline text-primary">1.8L</span>
+<span class="label-sm text-on-surface-variant">Hydration</span>
+</div>
+<!-- Metric Card 2 -->
+<div class="col-span-1 bg-surface-container-low rounded-[2rem] p-5 flex flex-col items-center justify-center text-center border border-white/5">
+<span class="material-symbols-outlined text-primary-container text-2xl mb-2">restaurant</span>
+<span class="text-2xl font-headline text-primary">1,420</span>
+<span class="label-sm text-on-surface-variant">Calories</span>
+</div>
+<!-- Scan Prompt Card -->
+<div class="col-span-2 bg-gradient-to-br from-surface-container-high to-surface-container rounded-[2rem] p-6 border border-white/5 relative overflow-hidden group">
+<div class="relative z-10 flex flex-col h-full justify-between">
+<div>
+<h4 class="font-headline text-lg text-primary">New Meal?</h4>
+<p class="body-sm text-on-surface-variant">Scan now for instant stats</p>
+</div>
+<div class="mt-4">
+<span class="material-symbols-outlined text-primary-container group-hover:translate-x-2 transition-transform">arrow_forward</span>
+</div>
+</div>
+<div class="absolute -right-4 -bottom-4 opacity-10">
+<span class="material-symbols-outlined text-[120px]" style="font-variation-settings: 'FILL' 1;">document_scanner</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Content Sections: Prohibited list, using tonal cards instead -->
+<section class="px-6 mb-8">
+<div class="bg-surface-container-lowest rounded-[2.5rem] p-8 border border-white/5">
+<div class="flex items-center gap-4 mb-6">
+<div class="w-12 h-12 rounded-2xl bg-secondary/20 flex items-center justify-center">
+<span class="material-symbols-outlined text-secondary">psychology</span>
+</div>
+<div>
+<h4 class="font-headline text-xl text-primary">Mind-Body Sync</h4>
+<p class="label-md text-on-surface-variant">Personalized by NutriMind AI</p>
+</div>
+</div>
+<p class="body-md text-on-surface-variant leading-relaxed">
+          Our laboratory-grade AI monitors your micronutrient intake to optimize cognitive performance and metabolic health.
+        </p>
+</div>
+</section>
+</main>
+<!-- Shared Component: BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full z-50">
+<div class="bg-[#0b1326]/80 backdrop-blur-2xl rounded-t-[2rem] border-t border-white/5 shadow-[0_-4px_24px_rgba(0,0,0,0.4)] px-4 pb-6 pt-3 flex justify-around items-center">
+<a class="flex flex-col items-center justify-center text-[#00FFB2] bg-[#00FFB2]/10 rounded-xl px-4 py-1 active:translate-y-1 duration-300 transition-all" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">home</span>
+<span class="font-['Inter'] text-[10px] font-medium tracking-wide mt-1">Home</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-500 hover:text-[#47ffb8] active:translate-y-1 duration-300 transition-all" href="#">
+<span class="material-symbols-outlined">document_scanner</span>
+<span class="font-['Inter'] text-[10px] font-medium tracking-wide mt-1">Scanner</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-500 hover:text-[#47ffb8] active:translate-y-1 duration-300 transition-all" href="#">
+<span class="material-symbols-outlined">insights</span>
+<span class="font-['Inter'] text-[10px] font-medium tracking-wide mt-1">Insights</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-500 hover:text-[#47ffb8] active:translate-y-1 duration-300 transition-all" href="#">
+<span class="material-symbols-outlined">person</span>
+<span class="font-['Inter'] text-[10px] font-medium tracking-wide mt-1">Profile</span>
+</a>
+</div>
+</nav>
+<!-- Floating Action Button: Suppressed for landing home logic as per instructions but available for secondary pages if needed. Included here as an accent for "Get Started" context -->
+<div class="fixed bottom-24 right-6 md:hidden">
+<button class="w-14 h-14 bg-primary-container text-on-primary rounded-full shadow-lg flex items-center justify-center neon-glow-primary active:scale-90 transition-transform">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">add</span>
+</button>
+</div>
+</body></html>
